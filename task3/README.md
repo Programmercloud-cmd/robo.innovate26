@@ -59,7 +59,7 @@ Open `artifacts/my_task3_run/index.html`. [Python simulation and verification gu
 - **Unreal film:** the delivered native C++ model is pinned to Greenfield revision 30, not the later revision 37 layout. The revision 37 migration studies are preserved but do not constitute a completed native port.
 - **Adapted Greenfield 37:** the primary source and frozen layout replay come from [task3/simulation-handoff](https://github.com/Programmercloud-cmd/robo.innovate26/tree/task3/simulation-handoff).
 - **Jacob operational model:** the self-contained alternative is preserved from [task3/jacob1](https://github.com/Programmercloud-cmd/robo.innovate26/tree/task3/jacob1); its engine and validation are separate.
-- Input brick identities, shades and quality are synthetic for the factory demos. Throughput is modelled, not independently measured industrial performance. The repository does not contain a verified live physical perception-to-Isaac factory sync.
+- Input brick identities, shades and quality are synthetic for the factory demos. Throughput is modelled, not independently measured industrial performance. The Task 3 industrial factory does not receive live physical camera observations; the distinct [Task 2 Franka LEGO digital twin](../task2/README.md) does.
 
 Further reading: [original handoff](TASK3_README.md), [Unreal project guide](unreal/README.md), [native comparison](docs/unreal_native_goal.md), [layout study](docs/greenfield37_layout_handoff.md), [Unreal 37 review](docs/unreal_greenfield37_review.md).
 
