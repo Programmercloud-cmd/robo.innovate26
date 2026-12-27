@@ -1,27 +1,26 @@
-# Repository consolidation and provenance
+# Repository map
 
-This repository contains independent hackathon workstreams. The organization pass moves tracked source and evidence into project directories without changing simulation, perception, robot, or rendering behavior. Run commands in the relevant project directory.
+Each task has one starting point on `main`. Run commands from the relevant task directory. The source links below point to the exact commits used for the hackathon handoff.
 
-| Original branch | Source commit | Consolidated location |
+| Task | Start here | Source |
 | --- | --- | --- |
-| [simulation/demo-progress-20261025](https://github.com/Programmercloud-cmd/robo.innovate26/tree/simulation/demo-progress-20261025) | [`5fcda264779a`](https://github.com/Programmercloud-cmd/robo.innovate26/commit/5fcda264779a675ae39bc3d7f511f6ceebc61d67) | `task2/simulation/` |
-| [task1](https://github.com/Programmercloud-cmd/robo.innovate26/tree/task1) | [`4e99c328cd21`](https://github.com/Programmercloud-cmd/robo.innovate26/commit/4e99c328cd2102a42f8358f755580d2f4934092b) | `task1/` |
-| [task2/jacob](https://github.com/Programmercloud-cmd/robo.innovate26/tree/task2/jacob) | [`13f37dad1980`](https://github.com/Programmercloud-cmd/robo.innovate26/commit/13f37dad1980bcbc4491b7f27d8962602e49fea0) | `task2/jacob/` |
-| [task2/nitish](https://github.com/Programmercloud-cmd/robo.innovate26/tree/task2/nitish) | [`6642362b9538`](https://github.com/Programmercloud-cmd/robo.innovate26/commit/6642362b953898a1d4fc3f91def2348dacef6ebc) | `task2/codex_stuff/` |
-| [task2/nitish-local](https://github.com/Programmercloud-cmd/robo.innovate26/tree/task2/nitish-local) | [`095b102ac5f8`](https://github.com/Programmercloud-cmd/robo.innovate26/commit/095b102ac5f818aed8b840663f20af7a53903223) | `task2/` (primary factory teaching, live digital twin and perception; original README saved as `FACTORY_README.md`) |
-| [task3/jacob1](https://github.com/Programmercloud-cmd/robo.innovate26/tree/task3/jacob1) | [`22a5c6b938aa`](https://github.com/Programmercloud-cmd/robo.innovate26/commit/22a5c6b938aad47c08482352d7783580139a3408) | `task3/task3_checkpoint/operational_jacob1/` (standalone operational model); complete alternate tree stays on source branch |
-| [task3/simulation-handoff](https://github.com/Programmercloud-cmd/robo.innovate26/tree/task3/simulation-handoff) | [`44bbbef5812f`](https://github.com/Programmercloud-cmd/robo.innovate26/commit/44bbbef5812f7b8b6f88af4961d81ba2aa254f5e) | `task3/` (primary adapted-layout snapshot) |
+| 1 · Brick inspection | [Camera classifier](../task1/README.md) | [`4e99c328cd21`](https://github.com/Programmercloud-cmd/robo.innovate26/commit/4e99c328cd2102a42f8358f755580d2f4934092b) |
+| 2 · Franka LEGO sorting | [Digital twin, camera and robot](../task2/README.md) | [`095b102ac5f8`](https://github.com/Programmercloud-cmd/robo.innovate26/commit/095b102ac5f818aed8b840663f20af7a53903223) |
+| 3 · Brickflow | [Factory replay and Unreal film](../task3/README.md) | [`44bbbef5812f`](https://github.com/Programmercloud-cmd/robo.innovate26/commit/44bbbef5812f7b8b6f88af4961d81ba2aa254f5e) |
 
-Task 3 uses the layout handoff snapshot, not a file-by-file merge of incompatible Greenfield variants. Jacob's operational package is copied as a separate checkpoint. The original branches, source histories and release assets are retained. Large recorded replays and experiment evidence are kept because they support reproducibility; generated runtime output should remain ignored as documented in each project.
+Task 2 uses the factory workcell with read-only FR3 telemetry and a camera that measures occupancy and color at fixed positions. The saved USD contains the static workcell. The running perception pipeline supplies the brick display. For the live setup, see the [camera guide](../task2/digital_twin/perception/README.md).
 
-Task 2 now uses the November 22 archive of the October factory work, a direct descendant of `task2/jacob`. The older teaching baseline and independent Nitish RGB-D/MoveIt project remain in their original subdirectories. The earlier Isaac Sim/BrickSim experiment is grouped under `task2/simulation/`; its tracked files are unchanged. The primary snapshot's original file contents are preserved, with its root README renamed to `FACTORY_README.md`. The new Task 2 README explains the original saved screenshots and their evidence limits.
+Task 3 uses the Greenfield 37 layout for its interactive replay. The delivered Unreal film uses the revision 30 reference. The [factory guide](../task3/README.md) explains how to replay the layout, reproduce the Python model, and inspect the Unreal project. Recorded checkpoints supply inputs for the replay and tests.
 
-## Integration status
+## Historical source branches
 
-- Task 1: camera-based industrial brick detection, tracking and good/bad classification. See its README for data/weights not included in Git.
-- Task 2: the registered Isaac/PhysX measured-state twin consumes read-only FR3 telemetry; the external C920 perception pipeline updates visible brick occupancy and color in 144 source and 24 designated conveyor slots. The committed USD is a static recorded-state snapshot; live brick visuals are supplied by the perception pipeline. Physical commissioning and calibration are environment-dependent.
-- Earlier Isaac Sim: the historical 300-brick LEGO workcell geometry, BrickSim and synthetic perception experiments are preserved in `task2/simulation/`.
-- Task 3: industrial factory planning and simulated material flow; synthetic perception inputs and kinematic assumptions. The Unreal 30 film and adapted Greenfield 37 replay are separate versions.
-- The Task 2 fixed-slot display supports real camera-driven updates, with saved live source-to-display evidence and uncertainty handling. The display has no execution-inventory authority. The industrial Task 3 simulation remains separate and uses synthetic inputs; no live camera-to-Task 3 integration is claimed.
+These projects can be browsed independently. Each commit link opens the original snapshot, even if its branch moves.
 
-Historical handoff documents may retain original paths, branch names and VM references. Treat them as provenance, not evidence that a service, machine or hardware configuration is still available.
+| Project | Branch | Snapshot |
+| --- | --- | --- |
+| Initial Franka pose teaching and control | [`task2/jacob`](https://github.com/Programmercloud-cmd/robo.innovate26/tree/task2/jacob) | [`13f37dad1980`](https://github.com/Programmercloud-cmd/robo.innovate26/tree/13f37dad1980bcbc4491b7f27d8962602e49fea0) |
+| RGB-D sorting and hand–eye calibration | [`task2/nitish`](https://github.com/Programmercloud-cmd/robo.innovate26/tree/task2/nitish) | [`6642362b9538`](https://github.com/Programmercloud-cmd/robo.innovate26/tree/6642362b953898a1d4fc3f91def2348dacef6ebc) |
+| Photo-based LEGO scene, BrickSim and synthetic perception | [`simulation/demo-progress-20261025`](https://github.com/Programmercloud-cmd/robo.innovate26/tree/simulation/demo-progress-20261025) | [`5fcda264779a`](https://github.com/Programmercloud-cmd/robo.innovate26/tree/5fcda264779a675ae39bc3d7f511f6ceebc61d67) |
+| Alternate factory operations model | [`task3/jacob1`](https://github.com/Programmercloud-cmd/robo.innovate26/tree/task3/jacob1) | [`22a5c6b938aa`](https://github.com/Programmercloud-cmd/robo.innovate26/tree/22a5c6b938aad47c08482352d7783580139a3408) |
+
+The [previous consolidated checkout](https://github.com/Programmercloud-cmd/robo.innovate26/tree/b0a5fbfcc2002652f6dc6adb18389e4c457f848b) preserves the former directory layout, including the original factory notes and historical files. Machine-specific paths in the handoff documents describe the hackathon setup.

@@ -1,1 +1,0 @@
-"""Franka LEGO sorting demo."""

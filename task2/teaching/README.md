@@ -1,6 +1,6 @@
 Factory task: transfer **columns of four bricks** from the 4×3 source stacks to conveyor poses **7–12**. The annotated reference is `resources/factory_layout.jpg`: 1–6 mark source anchors; 13 is an additional, unassigned image reference. The source grid now contains 18 poses labelled `n_j` (n=0–5, j=0–2).
 
-This branch uses a fresh factory `positions.json`; only factory taught and derived poses are present. All previous taught/input/output poses, trial logs and layouts are preserved on `task2/jacob/initial_task`. Common FR3 motion/recording tools and the robot's intrinsic URDF model are retained. The old a/b/c/d aliases and old workspace bounds are unavailable here.
+`positions.json` contains the factory poses. Record each source pose at grasp height with zero offset. The [annotated layout](../resources/factory_layout.jpg) shows the source and destination locations. The motion and recording tools use the FR3 URDF in this directory.
 
 After positioning the arm and holding it still, record:
 

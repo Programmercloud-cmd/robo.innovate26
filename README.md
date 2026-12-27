@@ -12,9 +12,8 @@ Our flagship deliverable is **Task 3: Brickflow**, a factory simulation develope
 
 | Explore | Where |
 | --- | --- |
-| Original Python factory simulation | [Python/SimPy model and reproduction instructions](task3/docs/task3_revision14_handoff.md) |
-| Latest adapted factory view | [Greenfield 37 layout and recorded replay](task3/docs/greenfield37_layout_handoff.md) |
-| Alternate operational model | [Jacob's operational simulation](task3/task3_checkpoint/operational_jacob1/README.txt) |
+| Python factory simulation | [Python/SimPy model and reproduction instructions](task3/docs/task3_revision14_handoff.md) |
+| Interactive factory replay | [Greenfield 37 layout and recorded replay](task3/docs/greenfield37_layout_handoff.md) |
 | Unreal Engine project | [Native C++ simulation, rendering and build guide](task3/unreal/README.md) |
 | Output video | [Continuous cinematic workflow](task3/docs/unreal_continuous_film.md) |
 
@@ -37,21 +36,21 @@ The physical LEGO sorting workcell mirrors measured robot state in Isaac Sim and
 
 [Task 2 overview, screenshots and setup](task2/README.md) · [Saved USD workcell](task2/digital_twin/isaac/model/fr3_registered_workcell.usdc) · [Perception pipeline](task2/digital_twin/perception/README.md)
 
-## Repository structure
+## Find your task
 
 | Project | Description |
 | --- | --- |
 | [`task3/`](task3/README.md) | Flagship industrial factory: Python models, full-cart WebGL, Unreal project, cinematic, tests and evidence |
 | [`task1/`](task1/README.md) | Industrial brick inspection: live YOLO segmentation, tracking and color-based good/bad classification |
-| [`task2/`](task2/README.md) | Primary Franka LEGO sorting and live Isaac digital twin, external camera perception, conveyor handling and historical simulation work |
-| [`docs/`](docs/repository-map.md) | Branch provenance, repository organization and integration status |
+| [`task2/`](task2/README.md) | Franka LEGO sorting, live Isaac digital twin, camera perception and conveyor handling |
+| [`docs/`](docs/repository-map.md) | Project sources and archived implementations |
 
-Run project commands from the corresponding subdirectory; original handoff instructions refer to that project root. The original branches and release assets remain available.
+Run each project’s commands from its own directory.
 
 ## What the project demonstrates
 
 The industrial factory simulations model material flow from unloading to inspection, rejection, shade blending, layer formation, storage and dispatch. The original Python model, the later JavaScript event engine and the Unreal C++ engine are related but distinct versions. The delivered Unreal film is based on the pinned revision 30, while the adapted Greenfield 37 replay is a later factory layout.
 
-Task 2 contains the archived live robot and camera synchronized Isaac workcell, including fixed-slot brick detection and a saved USD snapshot. The Task 3 industrial factory remains a separate simulation with synthetic inputs and kinematic assumptions; its throughput is modeled, not measured industrial performance.
+Task 2 mirrors measured Franka robot motion and shows brick colors at designated positions using a physical camera. The Task 3 industrial factory remains a separate simulation with synthetic inputs and kinematic assumptions; its throughput is modeled, not measured industrial performance.
 
-See the [consolidation map](docs/repository-map.md) and [Task 3 guide](task3/README.md) for the exact source snapshots and limitations.
+See the [repository map](docs/repository-map.md) and [Task 3 guide](task3/README.md) for the exact source snapshots and limitations.

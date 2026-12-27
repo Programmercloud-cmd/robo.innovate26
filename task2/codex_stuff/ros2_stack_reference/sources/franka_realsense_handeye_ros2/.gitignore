@@ -1,7 +1,0 @@
-__pycache__/
-*.py[cod]
-build/
-install/
-log/
-.pytest_cache/
-results/

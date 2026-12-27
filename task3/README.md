@@ -20,15 +20,7 @@ python3 scripts/open_cart37_checkpoint.py
 
 Open the printed HTML file in a WebGL-enabled browser. This is the recorded, self-contained Greenfield 37 adapted-layout factory replay. No GPU VM, server, or extra Python dependency is needed for playback. See [layout handoff](docs/greenfield37_layout_handoff.md) for the configuration, validation evidence, capacity assumptions and budget.
 
-To open Jacob's separate operational layout instead:
-
-```bash
-python3 task3_checkpoint/operational_jacob1/server.py --port 8745
-```
-
-Open http://127.0.0.1:8745/viewer/; [operational model guide](task3_checkpoint/operational_jacob1/README.txt). This runs the browser-based engine, not the recorded Greenfield replay.
-
-## Reproduce the original Python factory model
+## Run the Python factory model
 
 ```bash
 python3 -m pip install --target .deps/plant_sim -r plant_sim/requirements.txt
@@ -53,14 +45,13 @@ Open `artifacts/my_task3_run/index.html`. [Python simulation and verification gu
 | [task3_checkpoint/](task3_checkpoint/) | Frozen replays, source snapshots, reports and evidence |
 | [tests_greenfield/](tests_greenfield/), [tests_native/](tests_native/), [tests_plant/](tests_plant/) | Regression and comparison tests |
 
-## Version and evidence boundaries
+## How the model and film relate
 
 - **Python/SimPy** is the original factory model; later Greenfield full-cart builds use a JavaScript event engine with Python packaging.
 - **Unreal film:** the delivered native C++ model is pinned to Greenfield revision 30, not the later revision 37 layout. The revision 37 migration studies are preserved but do not constitute a completed native port.
 - **Adapted Greenfield 37:** the primary source and frozen layout replay come from [task3/simulation-handoff](https://github.com/Programmercloud-cmd/robo.innovate26/tree/task3/simulation-handoff).
-- **Jacob operational model:** the self-contained alternative is preserved from [task3/jacob1](https://github.com/Programmercloud-cmd/robo.innovate26/tree/task3/jacob1); its engine and validation are separate.
 - Input brick identities, shades and quality are synthetic for the factory demos. Throughput is modelled, not independently measured industrial performance. The Task 3 industrial factory does not receive live physical camera observations; the distinct [Task 2 Franka LEGO digital twin](../task2/README.md) does.
 
 Further reading: [original handoff](TASK3_README.md), [Unreal project guide](unreal/README.md), [native comparison](docs/unreal_native_goal.md), [layout study](docs/greenfield37_layout_handoff.md), [Unreal 37 review](docs/unreal_greenfield37_review.md).
 
-Historical instructions referring to “repository root” refer to this Task 3 project directory. Cloud-specific paths and VM availability are historical; review them before attempting a rebuild. The original branches remain available as immutable reference points.
+Historical instructions referring to “repository root” refer to this Task 3 project directory. Cloud-specific paths and VM availability are historical; review them before attempting a rebuild. See the [repository map](../docs/repository-map.md) for source commits.

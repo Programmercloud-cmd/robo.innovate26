@@ -26,7 +26,6 @@ teaching/layer_stacking/controller
 digital_twin/bridge/read_hand
 digital_twin/bridge/read_state
 digital_twin/isaac/lego_contact/task/assets/owner_recorder_synthetic
-task2/codex_stuff/franka_lego_sorter/tools/read_robot_snapshot
 
 # ---------------------------------------------------------------
 # Logs, locks, partial writes
